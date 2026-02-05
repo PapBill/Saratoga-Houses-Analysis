@@ -8,5 +8,7 @@ The aim of the analysis is:
 This repo contains:
 1. SaratogaHouses.R 
 2. Saratoga_Report.pdf
-3. SaratogaHouses.xls
+3. SaratogaHouses.csv
+4. Saratoga_dataset_description.pdf
+   
    
